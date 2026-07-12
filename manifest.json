@@ -1,0 +1,30 @@
+{
+  "id": "logo-brand-kit-generator",
+  "title": "Logo Brand Kit Generator App",
+  "industry": "Media, Content & Creative",
+  "industryId": "media-content-creative",
+  "specialization": "Logo Brand Kit Generator",
+  "sourcePlatformGroup": "media-content-platform",
+  "sources": [
+    "AIBrandVoiceConsistencyChecker",
+    "AILocalizationTranslationAgency",
+    "AILogoBrandKitGenerator",
+    "AiInteriorDesign"
+  ],
+  "featureCount": 169,
+  "candidateFeatureCount": 244,
+  "eliminatedSimilarFeatures": 75,
+  "evidenceCount": 769,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 1,
+    "seededTables": 1,
+    "seededRows": 15
+  },
+  "visibleFeatureCount": 101,
+  "featureVisibilityMode": "source-backed-fallback"
+}
