@@ -3,7 +3,7 @@
 Industry: **Media, Content & Creative**  
 Specialization: **Logo Brand Kit Generator**
 
-This standalone application consolidates source-backed capabilities into 171 optimized features, including 23 visible data-backed or AI-enabled views. Its public demo SQLite database contains 15 sanitized source rows across 1 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 215 optimized features, including 70 visible data-backed or AI-enabled views. Its public demo SQLite database contains 15 sanitized source rows across 1 imported tables and 120 operational workflow records.
 
 ## Run locally
 

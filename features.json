@@ -4,10 +4,12 @@
     "canonicalKey": "accessibility recommender",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/accessibility-recommender"
+      "/accessibility-recommender",
+      "/advanced-ai?tool=accessibility-recommender"
     ],
     "sourceProjects": [
       "AiInteriorDesign"
@@ -16,6 +18,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/components/AdvancedAITools.jsx:34",
+        "route": "/advanced-ai?tool=accessibility-recommender",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AiInteriorDesign",
@@ -52,6 +61,188 @@
     ]
   },
   {
+    "name": "Agentic Design Consultant",
+    "canonicalKey": "agentic consultant design",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/advanced-ai?tool=design-consultant-turn"
+    ],
+    "sourceProjects": [
+      "AiInteriorDesign"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/components/AdvancedAITools.jsx:81",
+        "route": "/advanced-ai?tool=design-consultant-turn",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Client Insights",
+    "canonicalKey": "ai client insight",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=client-insights"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1028",
+        "route": "/ai/generate-quote?tool=client-insights",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Content Localization",
+    "canonicalKey": "ai content localization",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=localize"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:61",
+        "route": "/ai/generate-quote?tool=localize",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Glossary Generator",
+    "canonicalKey": "ai generator glossary",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=glossary-gen"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1181",
+        "route": "/ai/generate-quote?tool=glossary-gen",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Invoice Analyzer",
+    "canonicalKey": "ai analyzer invoice",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=invoice-analyzer"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1300",
+        "route": "/ai/generate-quote?tool=invoice-analyzer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Order Optimizer",
+    "canonicalKey": "ai optimizer order",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=order-optimizer"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1240",
+        "route": "/ai/generate-quote?tool=order-optimizer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Project Analyzer",
+    "canonicalKey": "ai analyzer project",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=project-analyzer"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:961",
+        "route": "/ai/generate-quote?tool=project-analyzer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "AI Samples",
     "canonicalKey": "ai sample",
     "aliases": [],
@@ -78,6 +269,136 @@
     ]
   },
   {
+    "name": "AI Suggestions",
+    "canonicalKey": "ai suggestion",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/ai-suggestions"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:229",
+        "route": "/ai/ai-suggestions",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Terminology Extraction",
+    "canonicalKey": "ai extraction terminology",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=terminology"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:150",
+        "route": "/ai/generate-quote?tool=terminology",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Translation",
+    "canonicalKey": "ai translation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=translate"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:19",
+        "route": "/ai/generate-quote?tool=translate",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Translation Memory",
+    "canonicalKey": "ai memory translation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=tm"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:188",
+        "route": "/ai/generate-quote?tool=tm",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Translator Matcher",
+    "canonicalKey": "ai matcher translator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=translator-matcher"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1086",
+        "route": "/ai/generate-quote?tool=translator-matcher",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "AI Usage",
     "canonicalKey": "ai usage",
     "aliases": [],
@@ -99,6 +420,88 @@
         "sourceProject": "AIBrandVoiceConsistencyChecker",
         "path": "server/routes/analytics.js:172",
         "route": "/ai-usage",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Verbs Title",
+    "canonicalKey": "ai title verb",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/interp/compliance-logging",
+      "/interp/dialect-adaptation",
+      "/interp/legal-glossary-pack",
+      "/interp/medical-glossary-pack",
+      "/interp/speaker-diarization",
+      "/interp/streaming-asr",
+      "/interp/streaming-mt",
+      "/interp/streaming-tts"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpComplianceLogging.jsx:1",
+        "route": "/interp/compliance-logging",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpDialectAdaptation.jsx:1",
+        "route": "/interp/dialect-adaptation",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpLegalGlossaryPack.jsx:1",
+        "route": "/interp/legal-glossary-pack",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpMedicalGlossaryPack.jsx:1",
+        "route": "/interp/medical-glossary-pack",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpSpeakerDiarization.jsx:1",
+        "route": "/interp/speaker-diarization",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpStreamingAsr.jsx:1",
+        "route": "/interp/streaming-asr",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpStreamingMt.jsx:1",
+        "route": "/interp/streaming-mt",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/InterpStreamingTts.jsx:1",
+        "route": "/interp/streaming-tts",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -342,10 +745,37 @@
     ]
   },
   {
+    "name": "Audience Persona Analyzer",
+    "canonicalKey": "analyzer audience persona",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/audience-persona"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:303",
+        "route": "/ai/audience-persona",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Back Translation",
     "canonicalKey": "back translation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -358,6 +788,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/back-translation",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -382,10 +819,37 @@
     ]
   },
   {
+    "name": "Back Translation Verification",
+    "canonicalKey": "back translation verification",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=back-translation"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:419",
+        "route": "/ai/generate-quote?tool=back-translation",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Bias Check",
     "canonicalKey": "bias check",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -398,6 +862,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/bias-check",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -422,30 +893,82 @@
     ]
   },
   {
+    "name": "Bias Inclusivity Checker",
+    "canonicalKey": "bias checker inclusivity",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=bias-check"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1362",
+        "route": "/ai/generate-quote?tool=bias-check",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Brand Heritage Consistency Tracker",
+    "canonicalKey": "brand consistency heritage tracker",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/heritage-consistency"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:364",
+        "route": "/ai/heritage-consistency",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Brand Voice",
     "canonicalKey": "brand voice",
     "aliases": [],
     "kinds": [
-      "api",
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/BrandVoice",
-      "/ai/brand-voice",
-      "/brand-voice",
-      "brand-voice"
+      "/ai/brand-voice"
     ],
     "sourceProjects": [
-      "AIAdCopyCreativeGenerator",
-      "AILocalizationTranslationAgency",
-      "AISocialMediaManager"
+      "AILocalizationTranslationAgency"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/logo-brand-kit-generator",
-      "media-content-creative/marketing-copy-generator",
-      "media-content-creative/social-media-manager"
+      "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/brand-voice",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -466,41 +989,84 @@
         "path": "client/src/pages/Dashboard.js:31",
         "route": "/ai/brand-voice",
         "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Brand Voice Analyzer",
+    "canonicalKey": "analyzer brand voice",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/brand-voice-analyzer"
+    ],
+    "sourceProjects": [
+      "AILogoBrandKitGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "backend/src/routes/customViews.js:314",
-        "route": "/brand-voice",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
+        "sourceProject": "AILogoBrandKitGenerator",
+        "path": "server/routes/ai.js:51",
+        "route": "/brand-voice-analyzer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Brand Voice Consistency",
+    "canonicalKey": "brand consistency voice",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=brand-voice"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "backend/src/routes/customViews.js:335",
-        "route": "/brand-voice",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:740",
+        "route": "/ai/generate-quote?tool=brand-voice",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Brand Voice Drift Detector",
+    "canonicalKey": "brand detector drift voice",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/voice-drift"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "backend/src/routes/customViews.js:364",
-        "route": "/brand-voice",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/App.jsx:70",
-        "route": "brand-voice",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/pages/BrandVoice.jsx",
-        "route": "/BrandVoice",
-        "originApp": "media-content-creative/social-media-manager"
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:289",
+        "route": "/ai/voice-drift",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
   },
@@ -709,6 +1275,32 @@
     ]
   },
   {
+    "name": "Channel Specific Tone Recommender",
+    "canonicalKey": "channel recommender specific tone",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/channel-tone"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:352",
+        "route": "/ai/channel-tone",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Channel Tone",
     "canonicalKey": "channel tone",
     "aliases": [],
@@ -855,6 +1447,7 @@
     "canonicalKey": "client insight",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -867,6 +1460,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/client-insights",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -983,6 +1583,89 @@
     ]
   },
   {
+    "name": "Competitor",
+    "canonicalKey": "competitor",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/ai/competitor"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/competitor",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js:85",
+        "route": "/ai/competitor",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/components/Layout.js:47",
+        "route": "/ai/competitor",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/Dashboard.js:34",
+        "route": "/ai/competitor",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Competitor Analysis",
+    "canonicalKey": "analysis competitor",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/competitor-analysis",
+      "/ai/generate-quote?tool=competitor"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker",
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:135",
+        "route": "/ai/competitor-analysis",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:904",
+        "route": "/ai/generate-quote?tool=competitor",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Competitor Benchmark",
     "canonicalKey": "benchmark competitor",
     "aliases": [],
@@ -1063,6 +1746,84 @@
         "sourceProject": "AIBrandVoiceConsistencyChecker",
         "path": "server/routes/analytics.js:8",
         "route": "/compliance-scores",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Content Analysis",
+    "canonicalKey": "analysis content",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/content-analysis"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:22",
+        "route": "/ai/content-analysis",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Content Summarization",
+    "canonicalKey": "content summarization",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=summarize"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:695",
+        "route": "/ai/generate-quote?tool=summarize",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Content Variation Generator",
+    "canonicalKey": "content generator variation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/variation-generator"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:328",
+        "route": "/ai/variation-generator",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -1196,6 +1957,32 @@
     ]
   },
   {
+    "name": "Cross Brand Competitive Benchmark",
+    "canonicalKey": "benchmark brand competitive cross",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/competitor-benchmark"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:316",
+        "route": "/ai/competitor-benchmark",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Crud Page",
     "canonicalKey": "crud",
     "aliases": [],
@@ -1235,6 +2022,7 @@
     "canonicalKey": "cultural",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -1247,6 +2035,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/cultural",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -1266,6 +2061,32 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/pages/Dashboard.js:23",
         "route": "/ai/cultural",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Cultural Adaptation",
+    "canonicalKey": "adaptation cultural",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=cultural"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:306",
+        "route": "/ai/generate-quote?tool=cultural",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -4259,6 +5080,32 @@
     ]
   },
   {
+    "name": "Design Cost Predictor",
+    "canonicalKey": "cost design predictor",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/advanced-ai?tool=cost-prediction"
+    ],
+    "sourceProjects": [
+      "AiInteriorDesign"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/components/AdvancedAITools.jsx:64",
+        "route": "/advanced-ai?tool=cost-prediction",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Design Id",
     "canonicalKey": "design id",
     "aliases": [],
@@ -4373,6 +5220,7 @@
     "canonicalKey": "compare doc",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -4385,6 +5233,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/doc-compare",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -4404,6 +5259,32 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/pages/Dashboard.js:33",
         "route": "/ai/doc-compare",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Document Comparison",
+    "canonicalKey": "comparison document",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=doc-compare"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:847",
+        "route": "/ai/generate-quote?tool=doc-compare",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -5365,28 +6246,25 @@
     "canonicalKey": "generate quote",
     "aliases": [],
     "kinds": [
-      "api",
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/ai/generate-quote",
-      "/generate-quote"
+      "/ai/generate-quote"
     ],
     "sourceProjects": [
-      "AILocalizationTranslationAgency",
-      "AIMemoryBookCreator"
+      "AILocalizationTranslationAgency"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/comic-book-generator",
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "backend/routes/ai.js:182",
-        "route": "/generate-quote",
-        "originApp": "media-content-creative/comic-book-generator"
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/generate-quote",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
       },
       {
         "kind": "page",
@@ -5475,6 +6353,7 @@
     "canonicalKey": "gen glossary",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -5487,6 +6366,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/glossary-gen",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -5515,6 +6401,7 @@
     "canonicalKey": "grammar",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -5527,6 +6414,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/grammar",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -5546,6 +6440,32 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/pages/Dashboard.js:19",
         "route": "/ai/grammar",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Grammar Style Check",
+    "canonicalKey": "check grammar style",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=grammar"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:98",
+        "route": "/ai/generate-quote?tool=grammar",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -6152,6 +7072,7 @@
     "canonicalKey": "analyzer invoice",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -6164,6 +7085,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/invoice-analyzer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -6317,6 +7245,7 @@
     "canonicalKey": "detect lang",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -6329,6 +7258,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/lang-detect",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -6381,6 +7317,32 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "server/routes/interpFeat_medicalGlossaryPack.js:91",
         "route": "/by-session/:langPair",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Language Detection",
+    "canonicalKey": "detection language",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=lang-detect"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:551",
+        "route": "/ai/generate-quote?tool=lang-detect",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -6489,6 +7451,7 @@
     "canonicalKey": "localize",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -6501,6 +7464,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/localize",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -6672,6 +7642,32 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/components/Layout.js:54",
         "route": "/interp/medical-glossary-pack",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Multi Team Approval Workflow",
+    "canonicalKey": "approval multi team workflow",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/approval-workflow"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:377",
+        "route": "/ai/approval-workflow",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -6911,6 +7907,32 @@
     ]
   },
   {
+    "name": "One Click Tone Rewriter",
+    "canonicalKey": "click one rewriter tone",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/tone-rewriter"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:403",
+        "route": "/ai/tone-rewriter",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Only5 Frontend Pages Workflow Ux Is Shallow Vs22 Page",
     "canonicalKey": "frontend is only5 page shallow ux vs22 workflow",
     "aliases": [],
@@ -6941,6 +7963,7 @@
     "canonicalKey": "optimizer order",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -6953,6 +7976,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/order-optimizer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -7145,6 +8175,7 @@
     "canonicalKey": "analyzer project",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -7157,6 +8188,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/project-analyzer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -7176,6 +8214,32 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/pages/Dashboard.js:35",
         "route": "/ai/project-analyzer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Project Quote Generator",
+    "canonicalKey": "generator project quote",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=generate-quote"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:1419",
+        "route": "/ai/generate-quote?tool=generate-quote",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -7211,6 +8275,7 @@
     "canonicalKey": "quality",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -7223,6 +8288,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/quality",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -7277,6 +8349,7 @@
     "canonicalKey": "readability",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -7289,6 +8362,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/readability",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -7308,6 +8388,58 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/pages/Dashboard.js:28",
         "route": "/ai/readability",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Readability Analysis",
+    "canonicalKey": "analysis readability",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=readability"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:596",
+        "route": "/ai/generate-quote?tool=readability",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Readability Score Analyzer",
+    "canonicalKey": "analyzer readability score",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/readability-score"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:391",
+        "route": "/ai/readability-score",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -7472,9 +8604,11 @@
     "canonicalKey": "optimizer room",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=room-optimizer",
       "/room-optimizer"
     ],
     "sourceProjects": [
@@ -7484,6 +8618,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/components/AdvancedAITools.jsx:18",
+        "route": "/advanced-ai?tool=room-optimizer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AiInteriorDesign",
@@ -7576,43 +8717,25 @@
     "canonicalKey": "sentiment",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/ai/sentiment",
-      "/sentiment"
+      "/ai/sentiment"
     ],
     "sourceProjects": [
-      "AIGameBalancingPlaytestingAgent",
-      "AILocalizationTranslationAgency",
-      "AIMemoryBookCreator"
+      "AILocalizationTranslationAgency"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/comic-book-generator",
-      "media-content-creative/game-balancing-playtesting-agent",
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/App.js:101",
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
         "route": "/ai/sentiment",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/pages/Dashboard.js:62",
-        "route": "/ai/sentiment",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameBalancingPlaytestingAgent",
-        "path": "client/src/App.jsx:145",
-        "route": "/sentiment",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+        "originApp": "media-content-creative/logo-brand-kit-generator"
       },
       {
         "kind": "page",
@@ -7633,6 +8756,115 @@
         "sourceProject": "AILocalizationTranslationAgency",
         "path": "client/src/pages/Dashboard.js:26",
         "route": "/ai/sentiment",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Sentiment Analysis",
+    "canonicalKey": "analysis sentiment",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=sentiment",
+      "/ai/sentiment-analysis"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker",
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:247",
+        "route": "/ai/sentiment-analysis",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:472",
+        "route": "/ai/generate-quote?tool=sentiment",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Seo",
+    "canonicalKey": "seo",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/ai/seo"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/seo",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js:75",
+        "route": "/ai/seo",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/components/Layout.js:46",
+        "route": "/ai/seo",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/Dashboard.js:24",
+        "route": "/ai/seo",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Seo Localization",
+    "canonicalKey": "localization seo",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=seo"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:361",
+        "route": "/ai/generate-quote?tool=seo",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
@@ -7994,6 +9226,62 @@
     ]
   },
   {
+    "name": "Style Transfer",
+    "canonicalKey": "style transfer",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=style-transfer",
+      "/ai/style-transfer"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/style-transfer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:651",
+        "route": "/ai/generate-quote?tool=style-transfer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js:80",
+        "route": "/ai/style-transfer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/components/Layout.js:20",
+        "route": "/ai/style-transfer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/Dashboard.js:29",
+        "route": "/ai/style-transfer",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Subscription",
     "canonicalKey": "subscription",
     "aliases": [],
@@ -8027,10 +9315,37 @@
     ]
   },
   {
+    "name": "Subtitle Caption Generation",
+    "canonicalKey": "caption generation subtitle",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=subtitles"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:796",
+        "route": "/ai/generate-quote?tool=subtitles",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Subtitles",
     "canonicalKey": "subtitle",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -8043,6 +9358,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/subtitles",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8071,22 +9393,26 @@
     "canonicalKey": "summarize",
     "aliases": [],
     "kinds": [
-      "api",
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/ai/summarize",
-      "/summarize"
+      "/ai/summarize"
     ],
     "sourceProjects": [
-      "AILocalizationTranslationAgency",
-      "AINewsletterGenerator"
+      "AILocalizationTranslationAgency"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/logo-brand-kit-generator",
-      "media-content-creative/marketing-copy-generator"
+      "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/summarize",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8107,13 +9433,6 @@
         "path": "client/src/pages/Dashboard.js:30",
         "route": "/ai/summarize",
         "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:197",
-        "route": "/summarize",
-        "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
   },
@@ -8122,9 +9441,11 @@
     "canonicalKey": "score sustainability",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=sustainability-score",
       "/sustainability-score"
     ],
     "sourceProjects": [
@@ -8134,6 +9455,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/components/AdvancedAITools.jsx:49",
+        "route": "/advanced-ai?tool=sustainability-score",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AiInteriorDesign",
@@ -8200,6 +9528,7 @@
     "canonicalKey": "terminology",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -8212,6 +9541,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/terminology",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8274,6 +9610,7 @@
     "canonicalKey": "tm",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -8286,6 +9623,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/tm",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8340,6 +9684,7 @@
     "canonicalKey": "translate",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -8352,6 +9697,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/translate",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8376,10 +9728,37 @@
     ]
   },
   {
+    "name": "Translation Quality Assessment",
+    "canonicalKey": "assessment quality translation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quote?tool=quality"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js:241",
+        "route": "/ai/generate-quote?tool=quality",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
     "name": "Translator Matcher",
     "canonicalKey": "matcher translator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -8392,6 +9771,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js",
+        "route": "/ai/translator-matcher",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8427,28 +9813,18 @@
     ],
     "routes": [
       "/TranslatorPage",
-      "/ai/translator",
       "/translator",
       "/translators"
     ],
     "sourceProjects": [
       "AIAdCopyCreativeGenerator",
-      "AILocalizationTranslationAgency",
-      "aIVoiceAgent"
+      "AILocalizationTranslationAgency"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/game-balancing-playtesting-agent",
       "media-content-creative/logo-brand-kit-generator",
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "aIVoiceAgent",
-        "path": "src/app/(dashboard)/ai/translator/page.tsx",
-        "route": "/ai/translator",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
       {
         "kind": "page",
         "sourceProject": "AILocalizationTranslationAgency",
@@ -8498,9 +9874,11 @@
     "canonicalKey": "forecaster trend",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=trend-forecaster",
       "/trend-forecaster"
     ],
     "sourceProjects": [
@@ -8510,6 +9888,13 @@
       "media-content-creative/logo-brand-kit-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/components/AdvancedAITools.jsx:5",
+        "route": "/advanced-ai?tool=trend-forecaster",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AiInteriorDesign",
@@ -8636,6 +10021,32 @@
         "sourceProject": "AIBrandVoiceConsistencyChecker",
         "path": "server/routes/ai.js:214",
         "route": "/vocab-compliance",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      }
+    ]
+  },
+  {
+    "name": "Vocabulary Compliance Checker",
+    "canonicalKey": "checker compliance vocabulary",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/vocab-compliance"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/featureConfig.js:340",
+        "route": "/ai/vocab-compliance",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       }
     ]
