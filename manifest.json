@@ -11,12 +11,12 @@
     "AILogoBrandKitGenerator",
     "AiInteriorDesign"
   ],
-  "featureCount": 169,
-  "candidateFeatureCount": 244,
-  "eliminatedSimilarFeatures": 75,
-  "evidenceCount": 769,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 171,
+  "candidateFeatureCount": 254,
+  "eliminatedSimilarFeatures": 83,
+  "evidenceCount": 773,
+  "aiPageCount": 23,
+  "sourceAIPageCount": 23,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 1,
     "seededRows": 15
   },
-  "visibleFeatureCount": 101,
-  "featureVisibilityMode": "source-backed-fallback"
+  "visibleFeatureCount": 23,
+  "featureVisibilityMode": "seeded-or-ai"
 }
